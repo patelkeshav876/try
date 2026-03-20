@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import NET from "vanta/dist/vanta.net.min";
 import * as THREE from "three";
 import axios from "axios";
+import API_BASE_URL from "../utils/api";
 
 const Login = () => {
   const navigate = useNavigate();
@@ -46,7 +47,7 @@ const Login = () => {
     setError("");
 
     try {
-      const response = await axios.post("http://localhost:5000/api/auth/login", formData);
+      const response = await axios.post(`${API_BASE_URL}/api/auth/login`, formData);
       localStorage.setItem("token", response.data.token);
       localStorage.setItem("user", JSON.stringify(response.data.user));
       navigate('/dashboard');
