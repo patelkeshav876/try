@@ -1,0 +1,1 @@
+import{j as e}from"./scanner-vendor-fYbJdHbn.js";import"./react-vendor-DTWDGwUL.js";function r(){return e.jsxs("div",{className:"p-6",children:[e.jsx("h2",{className:"text-xl font-bold",children:"User Management"}),e.jsx("p",{className:"mt-2 text-gray-600",children:"Admin can add/remove users and manage roles."})]})}export{r as default};

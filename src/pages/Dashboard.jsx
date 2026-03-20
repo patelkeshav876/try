@@ -1,6 +1,6 @@
 
 import react from 'react'
-import Sidebar from '../components/sidebar'
+import Sidebar from '../components/Sidebar'
 import TopBar from '../components/TopBar'
 
 const dashboardCards = [

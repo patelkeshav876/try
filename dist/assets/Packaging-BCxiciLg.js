@@ -1,0 +1,1 @@
+import{j as a}from"./scanner-vendor-fYbJdHbn.js";import"./react-vendor-DTWDGwUL.js";function n(){return a.jsxs("div",{className:"p-6",children:[a.jsx("h2",{className:"text-xl font-bold",children:"Packaging & Loading"}),a.jsx("p",{className:"mt-2 text-gray-600",children:"Picking lists, packaging operations and loading progress."})]})}export{n as default};
